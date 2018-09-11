@@ -12,3 +12,5 @@ Functions may or may not be explicitly implemented but can work.
 
 ## Doesn't work
 - Selecting a column via `col()`
+- Streaming
+- mlib
