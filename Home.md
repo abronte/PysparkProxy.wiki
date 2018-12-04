@@ -1,16 +1,15 @@
 # Implementation Status
-## Works and tested
-All functions are implemented and tested.
-- [DataFrameReader](http://spark.apache.org/docs/2.3.0/api/python/pyspark.sql.html#pyspark.sql.DataFrameReader)
-- [DataFrameWriter](http://spark.apache.org/docs/2.3.0/api/python/pyspark.sql.html#pyspark.sql.DataFrameWriter)
+## Whats been implemented 
+Look at the [tests](https://github.com/abronte/PysparkProxy/tree/master/tests) to see exactly what is implemented and tested.
 
-## Works but not fully tested
-Functions may or may not be explicitly implemented but can work.
-- DataFrame
-- SQLContext
-- SparkContext
+There are various catch all functions so don't be worried if you don't see a specific function tested because it should work.
 
-## Doesn't work
-- Selecting a column via `col()`
-- Streaming
-- mlib
+If you run into something that hasn't been implemented or doesn't work, please open an [issue](https://github.com/abronte/PysparkProxy/issues).
+
+## What has not been implemented
+The machine learning and streaming packages are mostly what are left. Specifically if you require any of these:
+* `pyspark.ml`
+* `pyspark.mlib`
+* `pyspark.streaming`
+
+`pyspark.ml` implementation is currently in the works https://github.com/abronte/PysparkProxy/issues/26
