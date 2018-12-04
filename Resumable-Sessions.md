@@ -62,6 +62,7 @@ This a sha1 hash is created from this payload and stored with the resulting resp
 Since calling the same piece of code will generate the same payload, we can send the client the cached result instead of re-running the same piece of code. 
 
 ## Shortcomings
+### Initializing many of the same object
 The main problem with this current approach is there are some uses cases where you need to create multiple distinct objects but have the same creation params.
 
 For example, specifying column types. 
@@ -71,3 +72,11 @@ df.select(df.age.cast(StringType()).alias('ages')).collect()
 In this case only one `StringType()` object would actually be created. 
 
 I haven't really tested this yet with resumable sessions so I'm not sure what the impact may be. There are probably other use cases I'm not accounting for as well.
+
+### Overwriting objects
+Currently objects that get created live forever on the server. This may or may not cause problems, but its worth pointing out. Especially if there is a line of code you keep editing and running.
+
+In the future to help solve this I think theres two things that need to happen.
+
+1. Client hooks into the objects destructor to release objects on the server
+2. The server keeps track of what objects have been called and releases dead ones
