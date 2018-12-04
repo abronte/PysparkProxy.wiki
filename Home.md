@@ -8,6 +8,7 @@ If you run into something that hasn't been implemented or doesn't work, please o
 
 ## What has not been implemented
 The machine learning and streaming packages are mostly what are left. Specifically if you require any of these:
+* pyspark session builder
 * `pyspark.ml`
 * `pyspark.mlib`
 * `pyspark.streaming`
