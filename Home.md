@@ -2,7 +2,7 @@
 ## Whats been implemented 
 Look at the [tests](https://github.com/abronte/PysparkProxy/tree/master/tests) to see exactly what is implemented and tested.
 
-There are various catch all functions so don't be worried if you don't see a specific function tested because it should work.
+There are various catch all functions so don't be worried if you don't see a specific function tested. It should still work. 
 
 If you run into something that hasn't been implemented or doesn't work, please open an [issue](https://github.com/abronte/PysparkProxy/issues).
 
