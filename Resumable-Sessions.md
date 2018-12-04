@@ -1,4 +1,3 @@
-# Resumable Sessions
 Resumable sessions is a configurable option that allows the same code to be run client side without re-computing things server side. Only the new code that you produce that hasn't run yet will actually get executed in Spark. This allows you to get a notebook style computation environment in a regular python file.
 
 Lets say we have this simple spark application `example.py`:
